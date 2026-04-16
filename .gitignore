@@ -1,0 +1,11 @@
+.env
+.pyc
+bin/
+lib/
+venv/pyvenv.cfg
+__pycache__/ingestion.cpython-312.pyc
+__pycache__/mapping.cpython-312.pyc
+.DS_Store
+__pycache__/validation.cpython-312.pyc
+data/
+testapi.py
